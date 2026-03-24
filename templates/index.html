@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+    <h1>💳 Fraud Detection System</h1>
+
+    <form action="/predict" method="post">
+        <label>Amount:</label><br>
+        <input type="text" name="amount" required><br><br>
+
+        <label>Time:</label><br>
+        <input type="text" name="time" required><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
